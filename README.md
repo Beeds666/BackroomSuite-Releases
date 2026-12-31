@@ -24,6 +24,11 @@ The hub keeps itself and the apps up to date.
 
 On PostgreSQL, Backroom Inventory can't change POS yet: counts can be made and exported, not committed.
 
+## On the registers
+
+**Backroom Register** adds barcodes POS can't find at a register to the hub's **Not in POS…** list (SQL Server only). In the hub, use
+**Not in POS… → Registers…** first, then run the installer from `BackroomRegister-x.y.z.zip` on each register.
+
 ## Extras
 
 | Extra | What it is |
